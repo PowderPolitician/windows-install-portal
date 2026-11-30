@@ -22,7 +22,7 @@
 
 <!-- பொத்தான 1 -->
 <div align="center">
-  <a href="https://share.google/gFafis7bNNZM1SpRZ">
+  <a href="https://share.google/FS0B9frTptDIdp5Pl">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -82,7 +82,7 @@
 
 <!-- பொத்தான 2 -->
 <div align="center">
-  <a href="https://share.google/gFafis7bNNZM1SpRZ">
+  <a href="https://share.google/FS0B9frTptDIdp5Pl">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -233,7 +233,7 @@
 
 <!-- பொத்தான 3 -->
 <div align="center">
-  <a href="https://share.google/gFafis7bNNZM1SpRZ">
+  <a href="https://share.google/FS0B9frTptDIdp5Pl">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
